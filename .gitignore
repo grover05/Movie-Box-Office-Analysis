@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.vscode/*.log
+data/movies_raw.csv
+data/movies_clean.csv
+data/model.pkl
+figures/*.png
+.streamlit/secrets.toml
